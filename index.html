@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AQENIX | Built by Kishor SV</title>
+  <link rel="stylesheet" href="/index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Master Enterprise Application Layout Shell -->
+  <div class="app-layout">
+    
+    <!-- Floating Glass Enterprise Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-logo">
+          <div class="brand-icon-glow">
+            <svg class="brand-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">AQENIX</span>
+            <span class="brand-version">Built by Kishor SV</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workspace Selector -->
+      <div class="workspace-card">
+        <div class="workspace-info">
+          <span class="workspace-label">ACTIVE WORKSPACE</span>
+          <div class="workspace-name-row">
+            <span class="workspace-dot"></span>
+            <span class="workspace-title">Production Sandbox</span>
+          </div>
+        </div>
+        <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </div>
+
+      <!-- Sidebar Navigation Menu -->
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">STUDIO APPS</div>
+        <a href="#input-card" class="nav-item active">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+          <span>Python Sandbox</span>
+          <span class="nav-badge">Live</span>
+        </a>
+        <a href="#output-card" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+          <span>Executions &amp; Traces</span>
+        </a>
+        <a href="#enterprise-dashboard" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+          </svg>
+          <span>AI Intelligence</span>
+        </a>
+
+        <div class="nav-section-label">DEVELOPER ENGINE</div>
+        <a href="javascript:void(0)" id="nav-debug-trigger" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="8" y="8" width="8" height="8" rx="2"></rect>
+            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+          </svg>
+          <span>Step Debugger</span>
+        </a>
+        <a href="javascript:void(0)" id="nav-diff-trigger" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10"></line>
+            <line x1="12" y1="20" x2="12" y2="4"></line>
+            <line x1="6" y1="20" x2="6" y2="14"></line>
+          </svg>
+          <span>Diff Inspector</span>
+        </a>
+        <a href="javascript:void(0)" id="nav-shortcuts-trigger" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M8 16h8"></path>
+          </svg>
+          <span>Shortcuts Directory</span>
+        </a>
+      </nav>
+
+      <!-- Sidebar Bottom System Info & Profile -->
+      <div class="sidebar-footer">
+        <div class="system-health-card">
+          <div class="health-header">
+            <span class="pulse-dot green"></span>
+            <span class="health-text">Gemini 3.5 Engine Ready</span>
+          </div>
+          <span class="health-sub">99.98% Latency Score • Isolated Container</span>
+        </div>
+
+        <div class="user-profile-bar">
+          <div class="avatar-ring">
+            <span class="avatar-initials">KS</span>
+          </div>
+          <div class="profile-details">
+            <span class="user-name">Kishor SV</span>
+            <span class="user-tier">Creator &amp; Developer</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Application Viewport -->
+    <div class="main-wrapper">
+      
+      <!-- Top Navigation Header -->
+      <header class="top-nav">
+        <div class="top-nav-left">
+          <div class="nav-brand-badge" title="Enterprise Workspace Sandbox">
+            <div class="nav-brand-dot"></div>
+            <span>Sandbox</span>
+          </div>
+          <div class="breadcrumbs">
+            <span class="bc-segment">AQENIX</span>
+            <svg class="bc-sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            <span class="bc-segment">Python 3.11</span>
+            <svg class="bc-sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            <span class="bc-active" title="Code Execution Studio">Built by Kishor SV</span>
+          </div>
+        </div>
+
+        <div class="top-nav-center">
+          <!-- Global Quick Action Search Bar -->
+          <div class="search-box-wrapper">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="global-search-input" class="search-input" placeholder="Search prompts, scripts, or examples..." />
+          </div>
+        </div>
+
+        <div class="top-nav-right">
+          <!-- Primary Utility Group -->
+          <div class="nav-actions-group">
+            <!-- Shortcuts Toggle Button -->
+            <button id="shortcuts-toggle-btn" class="icon-text-btn shortcuts-toggle-btn" type="button" title="View Keyboard Shortcuts">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M8 16h8"></path>
+              </svg>
+              <span class="btn-label">Shortcuts</span>
+            </button>
+
+            <!-- History & Shared Links Dropdown -->
+            <div class="history-dropdown-wrapper">
+              <button id="history-toggle-btn" class="icon-text-btn history-toggle-btn" type="button" aria-haspopup="true" aria-expanded="false" title="View executed prompts history">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span class="btn-label">History</span>
+                <span id="history-badge" class="history-badge">0</span>
+              </button>
+
+              <div id="history-dropdown" class="history-dropdown hidden">
+                <div class="history-tabs-bar">
+                  <button id="tab-exec-btn" class="history-tab-btn active" type="button" title="View Executed Snippets History">
+                    <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span>Executions</span>
+                    <span id="history-tab-badge" class="history-badge">0</span>
+                  </button>
+                  <button id="tab-shares-btn" class="history-tab-btn" type="button" title="View Saved Direct Share Links">
+                    <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="18" cy="5" r="3"></circle>
+                      <circle cx="6" cy="12" r="3"></circle>
+                      <circle cx="18" cy="19" r="3"></circle>
+                      <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                      <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                    </svg>
+                    <span>Shared Links</span>
+                    <span id="shares-count-badge" class="shares-badge">0</span>
+                  </button>
+                </div>
+
+                <div class="history-dropdown-header">
+                  <span id="history-tab-title">Execution History (Last 10)</span>
+                  <button id="clear-history-btn" class="text-btn clear-history-btn" type="button">Clear</button>
+                </div>
+
+                <div id="history-list" class="history-list">
+                  <div class="empty-history-state">No execution history yet</div>
+                </div>
+
+                <div id="shared-links-container" class="history-list hidden">
+                  <div class="manual-import-box">
+                    <label class="manual-import-label" for="manual-share-input">Paste Shared Link / URL</label>
+                    <div class="manual-import-row">
+                      <input id="manual-share-input" type="text" class="manual-share-input" placeholder="Paste link (e.g. ?code=...)" />
+                      <button id="validate-import-btn" class="validate-import-btn" type="button" title="Validate and import pasted share link">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Validate &amp; Import</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div id="shared-links-list" class="shared-links-items-container">
+                    <div class="empty-history-state">No shared snippet links yet</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-divider"></div>
+
+          <!-- User & Theme Group -->
+          <div class="nav-user-group">
+            <!-- Theme Switcher -->
+            <button id="theme-toggle-btn" class="icon-text-btn theme-toggle-btn" type="button" title="Toggle Light/Dark Theme">
+              <svg id="theme-icon-moon" class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+              <svg id="theme-icon-sun" class="btn-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+              </svg>
+              <span id="theme-btn-text" class="btn-label">Dark</span>
+            </button>
+
+            <!-- User Avatar Badge -->
+            <div class="top-user-avatar" title="Account Settings">
+              <span>GA</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Container Area -->
+      <main class="main-content">
+        
+        <!-- Hero Metrics Dashboard Cards Row -->
+        <section class="hero-stats-grid">
+          <div class="stat-card">
+            <div class="stat-header">
+              <span class="stat-title">TOTAL EXECUTIONS</span>
+              <div class="stat-icon-wrapper blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-value-row">
+              <span id="hero-total-execs" class="stat-number">0</span>
+              <span class="stat-trend positive">+100% Ready</span>
+            </div>
+            <p class="stat-subtitle">Sandbox runs recorded in session</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <span class="stat-title">AVG RESPONSE LATENCY</span>
+              <div class="stat-icon-wrapper cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-value-row">
+              <span id="hero-avg-latency" class="stat-number">&lt;240 ms</span>
+              <span class="stat-trend cyan">Optimal</span>
+            </div>
+            <p class="stat-subtitle">High-speed Gemini 3.5 API stream</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <span class="stat-title">CYCLOMATIC COMPLEXITY</span>
+              <div class="stat-icon-wrapper purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-value-row">
+              <span id="hero-complexity-score" class="stat-number">1 (Low)</span>
+              <span class="stat-trend green">Healthy</span>
+            </div>
+            <p class="stat-subtitle">Branch decision points analyzer</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <span class="stat-title">SLOC &amp; CODE HEALTH</span>
+              <div class="stat-icon-wrapper emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-value-row">
+              <span id="hero-code-health" class="stat-number">100%</span>
+              <span class="stat-trend emerald">PEP 8 Valid</span>
+            </div>
+            <p class="stat-subtitle">Source lines &amp; style rating</p>
+          </div>
+        </section>
+
+        <!-- Python Code & Prompt Studio Input Card -->
+        <section class="glass-card input-card" id="input-card">
+          <div class="card-header">
+            <div class="card-header-left">
+              <div class="header-icon-box">
+                <svg class="header-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="header-titles">
+                <h2 class="card-main-title">Python Code &amp; Prompt Studio</h2>
+                <p class="card-sub-title">Enter custom code or describe logic for Gemini to compile, optimize &amp; execute</p>
+              </div>
+            </div>
+
+            <div class="header-right">
+              <button id="copy-code-btn" class="glass-btn copy-code-btn" type="button" title="Copy raw Python code to clipboard">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Copy Code</span>
+              </button>
+
+              <div class="share-expiration-wrapper" title="Set share link expiration period">
+                <svg class="select-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <select id="share-expiration-select" class="share-expiration-select">
+                  <option value="24h" selected>Expires in 24h</option>
+                  <option value="1h">Expires in 1h</option>
+                  <option value="7d">Expires in 7 days</option>
+                  <option value="never">Never expire</option>
+                </select>
+              </div>
+
+              <button id="share-snippet-btn" class="glass-btn share-snippet-btn" type="button" title="Share current snippet via direct link (Encodes code into Base64 URL)">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+                <span>Share Snippet</span>
+              </button>
+
+              <button id="download-script-btn" class="glass-btn download-script-btn" type="button" title="Download code as Python (.py) file">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Export .py</span>
+              </button>
+
+              <span class="tag-pill blue">Python 3.11</span>
+
+              <button id="collapse-input-btn" class="card-collapse-btn" type="button" title="Collapse or Expand Input Editor">
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="input-card-body" class="input-card-body">
+            
+            <!-- Code Editor Box -->
+            <div class="editor-wrapper">
+              <textarea 
+                id="code-input" 
+                class="code-textarea" 
+                rows="7" 
+                placeholder="Enter custom Python code or ask Gemini to write &amp; execute a script (e.g., 'Calculate the sum of the first 50 prime numbers and display each prime')..."
+              ></textarea>
+            </div>
+
+            <!-- Quick Example Presets Bar -->
+            <div class="quick-prompts-wrapper">
+              <span class="quick-label">⚡ QUICK EXAMPLES:</span>
+              <div class="preset-pills-row">
+                <button type="button" class="preset-btn" data-prompt="What is the sum of the first 50 prime numbers? Generate and run Python code for the calculation, and print the results.">Prime Numbers</button>
+                <button type="button" class="preset-btn" data-prompt="Write a Python script to compute the Fibonacci sequence up to 100 and print all terms along with their sum.">Fibonacci Series</button>
+                <button type="button" class="preset-btn" data-prompt="Estimate Pi using a Monte Carlo simulation with 50,000 random points in Python. Print the accuracy percentage.">Monte Carlo Pi</button>
+                <button type="button" class="preset-btn" data-prompt="Write and execute a Python script to check if a list of numbers [121, 1331, 12321, 45654, 9876] are palindromes.">Palindromes</button>
+                <button type="button" class="preset-btn" data-prompt="Write a Python script implementing QuickSort on 100 random integers. Benchmark performance and verify sorted order.">QuickSort Benchmark</button>
+                <button type="button" class="preset-btn" data-prompt="Write a Python script using regex to parse and extract email addresses, URLs, and phone numbers from a sample raw text block.">Regex Extractor</button>
+              </div>
+            </div>
+
+            <!-- Code Metrics & Status Dashboard Bar -->
+            <div id="enterprise-dashboard" class="enterprise-dashboard-card">
+              <div id="code-metrics-bar" class="dashboard-info-bar">
+                <div class="info-bar-left">
+                  <span class="metric-item" title="Total Lines of Code">
+                    <span class="metric-label">LOC:</span>
+                    <span id="metric-loc" class="metric-value">0</span>
+                  </span>
+                  <span class="metric-item" title="Source Lines of Code (non-empty, non-comment)">
+                    <span class="metric-label">SLOC:</span>
+                    <span id="metric-sloc" class="metric-value">0</span>
+                  </span>
+                  <span class="metric-item" title="Functions defined">
+                    <span class="metric-label">Functions:</span>
+                    <span id="metric-funcs" class="metric-value">0</span>
+                  </span>
+                  <span class="metric-item" title="Classes defined">
+                    <span class="metric-label">Classes:</span>
+                    <span id="metric-classes" class="metric-value">0</span>
+                  </span>
+                  <span class="metric-item" title="Total character count">
+                    <span class="metric-label">Chars:</span>
+                    <span id="metric-chars" class="metric-value">0</span>
+                  </span>
+                </div>
+
+                <div class="info-bar-center">
+                  <span id="autosave-status" class="autosave-status status-saved" title="Auto-saves draft to localStorage 2s after typing stops">
+                    <svg class="autosave-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                      <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                      <polyline points="7 3 7 8 15 8"></polyline>
+                    </svg>
+                    <span id="autosave-text">Auto-saved</span>
+                  </span>
+                  <span class="metric-item complexity-item" title="Estimated Cyclomatic Complexity based on decision points">
+                    <span class="metric-label">Complexity:</span>
+                    <span id="metric-complexity" class="metric-badge complexity-low">1 (Low)</span>
+                  </span>
+                </div>
+
+                <div class="info-bar-right">
+                  <span class="env-badge" title="Isolated Python 3 Environment">
+                    <svg class="env-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <span>Python 3.11</span>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Unified 48px Action Button Grid -->
+              <div class="dashboard-groups-wrapper">
+                
+                <!-- Core Execution Group -->
+                <div class="action-group action-group-execution">
+                  <div class="group-header">
+                    <span class="group-title">CORE EXECUTION</span>
+                  </div>
+                  <div class="group-buttons">
+                    <button id="run-btn" class="master-btn btn-primary-gradient" type="button" title="Execute script or run prompt (Ctrl+Enter)">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                      </svg>
+                      <span id="btn-text">Run Code</span>
+                      <kbd class="kbd-badge kbd-primary">Ctrl+Enter</kbd>
+                    </button>
+
+                    <button id="diff-btn" class="master-btn btn-glass-secondary" type="button" title="Compare current input against last executed prompt/code">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                      </svg>
+                      <span>Compare Diff</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- AI Intelligence Group -->
+                <div class="action-group action-group-intelligence">
+                  <div class="group-header">
+                    <span class="group-title">AI INTELLIGENCE</span>
+                  </div>
+                  <div class="group-buttons">
+                    <button id="suggest-btn" class="master-btn btn-glass-secondary" type="button" title="Analyze code with Gemini for bug checks &amp; performance tips">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                      </svg>
+                      <span>Suggest Improvements</span>
+                    </button>
+
+                    <button id="profile-btn" class="master-btn btn-glass-secondary" type="button" title="Analyze time/space complexity &amp; performance bottlenecks with Gemini (Ctrl+Shift+P)">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                      </svg>
+                      <span>Performance Profile</span>
+                      <kbd class="kbd-badge">Ctrl+Shift+P</kbd>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Developer Tools Group -->
+                <div class="action-group action-group-tools">
+                  <div class="group-header">
+                    <span class="group-title">DEVELOPER TOOLS</span>
+                  </div>
+                  <div class="group-buttons">
+                    <button id="format-btn" class="master-btn btn-glass-secondary" type="button" title="Format Python code style and PEP 8 indentation with Gemini (Ctrl+S)">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="m15 4 5 5-5 5"></path>
+                        <path d="M4 20h7"></path>
+                        <path d="M4 14h16"></path>
+                        <path d="M4 8h11"></path>
+                      </svg>
+                      <span id="format-btn-text">Format Code</span>
+                      <kbd class="kbd-badge">Ctrl+S</kbd>
+                    </button>
+
+                    <button id="debug-btn" class="master-btn btn-glass-secondary" type="button" title="Execute step-by-step with virtual trace &amp; local variable inspector (Ctrl+D)">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="8" y="8" width="8" height="8" rx="2"></rect>
+                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                      </svg>
+                      <span>Debug Code</span>
+                      <kbd class="kbd-badge">Ctrl+D</kbd>
+                    </button>
+
+                    <button id="generate-tests-btn" class="master-btn btn-glass-secondary" type="button" title="Generate comprehensive Python unit tests with Gemini">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <path d="m9 15 2 2 4-4"></path>
+                      </svg>
+                      <span>Unit Tests</span>
+                    </button>
+
+                    <button id="dashboard-share-btn" class="master-btn btn-glass-secondary" type="button" title="Encode code state into Base64 URL &amp; copy share link">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"></circle>
+                        <circle cx="6" cy="12" r="3"></circle>
+                        <circle cx="18" cy="19" r="3"></circle>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                      </svg>
+                      <span>Share Snippet</span>
+                    </button>
+
+                    <button id="clear-btn" class="master-btn btn-glass-danger" type="button" title="Clear input text">
+                      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                      </svg>
+                      <span>Clear Input</span>
+                    </button>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Execution Output Terminal Card -->
+        <section class="glass-card output-card" id="output-card">
+          <div class="card-header">
+            <div class="card-header-left">
+              <div class="header-icon-box green">
+                <svg class="header-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div class="header-titles">
+                <h2 class="card-main-title">Execution Results &amp; Console Logs</h2>
+                <p class="card-sub-title">Live stdout, stderr stream and Gemini AI sandbox execution trace</p>
+              </div>
+            </div>
+
+            <div class="output-header-actions">
+              <div class="terminal-theme-wrapper" title="Change Terminal Log Theme">
+                <svg class="select-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 2a10 10 0 0 0 0 20z"></path>
+                </svg>
+                <select id="terminal-theme-select" class="terminal-theme-select">
+                  <option value="default">Default Dark</option>
+                  <option value="monokai">Monokai</option>
+                  <option value="dracula">Dracula</option>
+                  <option value="solarized">Solarized Dark</option>
+                  <option value="nord">Nord</option>
+                  <option value="github-light">GitHub Light</option>
+                </select>
+              </div>
+
+              <button id="download-logs-btn" class="glass-btn download-logs-btn" type="button" title="Download console log stdout content as a .txt file">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Console Log</span>
+              </button>
+
+              <button id="clear-output-btn" class="glass-btn clear-output-btn" type="button">Clear Logs</button>
+
+              <button id="collapse-output-btn" class="card-collapse-btn" type="button" title="Collapse or Expand Execution Output">
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="output-container" class="output-container">
+            <div class="placeholder-state" id="placeholder-state">
+              <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              <p class="placeholder-text">No executions yet. Enter your code or prompt above and click <strong class="highlight-text">"Run Code"</strong>.</p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+  <!-- Diff Inspector Modal -->
+  <div id="diff-modal" class="diff-modal hidden">
+    <div class="diff-modal-content">
+      <div class="diff-header">
+        <div class="diff-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 3h5v5"></path>
+            <path d="M8 21H3v-5"></path>
+            <path d="M21 3l-7 7"></path>
+            <path d="M3 21l7-7"></path>
+          </svg>
+          <span>Side-by-Side Code Comparison</span>
+        </div>
+        <button id="close-diff-btn" class="text-btn" type="button">✕ Close Diff</button>
+      </div>
+      <div class="diff-body">
+        <div id="diff-container" class="diff-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Step Debugger & Virtual Trace Modal -->
+  <div id="debug-modal" class="debug-modal hidden">
+    <div class="debug-modal-content">
+      <div class="debug-header">
+        <div class="debug-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="8" y="8" width="8" height="8" rx="2"></rect>
+            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+          </svg>
+          <span>Python Step-by-Step Debugger &amp; Virtual Trace</span>
+        </div>
+        <button id="close-debug-btn" class="text-btn" type="button">✕ Exit Debugger</button>
+      </div>
+      <div class="debug-body">
+        <div id="debug-loading" class="debug-loading" style="display: none;">
+          <div class="spinner"></div>
+          <span>Analyzing Python script &amp; generating line-by-line virtual trace...</span>
+        </div>
+        <div id="debug-container" class="debug-container" style="display: none;">
+          <div class="debug-code-column">
+            <div class="column-header">
+              <span class="column-title">SOURCE CODE TRACE</span>
+              <span id="debug-active-scope" class="scope-badge">Scope: &lt;module&gt;</span>
+            </div>
+            <div id="debug-code-viewer" class="debug-code-viewer"></div>
+          </div>
+
+          <div class="debug-inspector-column">
+            <div class="debug-controls-bar">
+              <div class="step-nav-group">
+                <button id="debug-first-btn" class="debug-nav-btn" type="button" title="Go to First Step">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+                </button>
+                <button id="debug-prev-btn" class="debug-nav-btn" type="button" title="Previous Step (Left Arrow)">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="19 20 9 12 19 4 19 20"></polygon></svg>
+                  <span>Step Back</span>
+                </button>
+                <button id="debug-play-btn" class="debug-nav-btn play-btn" type="button" title="Auto Play / Pause Stepping">
+                  <svg id="debug-play-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                  <span id="debug-play-label">Auto Step</span>
+                </button>
+                <button id="debug-next-btn" class="debug-nav-btn primary-step" type="button" title="Next Step (Right Arrow)">
+                  <span>Step Forward</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"></polygon></svg>
+                </button>
+                <button id="debug-last-btn" class="debug-nav-btn" type="button" title="Go to Last Step">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+                </button>
+              </div>
+              <div class="step-counter-badge">
+                <span id="debug-step-text">Step 1 of 1</span>
+              </div>
+            </div>
+
+            <div class="debug-progress-track">
+              <div id="debug-progress-fill" class="debug-progress-fill" style="width: 0%;"></div>
+            </div>
+
+            <div class="active-line-box">
+              <div class="active-line-meta">
+                <span id="debug-line-num-badge" class="line-num-badge">Line 1</span>
+                <span id="debug-action-summary" class="action-summary">Executing line...</span>
+              </div>
+              <code id="debug-active-code-text" class="active-code-text"># Code statement</code>
+            </div>
+
+            <div class="inspector-section">
+              <div class="section-header">
+                <span class="section-title">LOCAL VARIABLES STATE</span>
+                <span id="debug-vars-count" class="badge">0 active</span>
+              </div>
+              <div id="debug-vars-container" class="debug-vars-container">
+                <div class="empty-vars">No local variables initialized at this step.</div>
+              </div>
+            </div>
+
+            <div class="inspector-section">
+              <div class="section-header">
+                <span class="section-title">TERMINAL STDOUT (ACCUMULATED)</span>
+              </div>
+              <pre id="debug-stdout-box" class="debug-stdout-box">(no console output yet)</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div id="shortcuts-modal" class="shortcuts-modal hidden">
+    <div class="shortcuts-modal-content">
+      <div class="shortcuts-header">
+        <div class="shortcuts-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M8 16h8"></path>
+          </svg>
+          <span>Keyboard Shortcuts</span>
+        </div>
+        <button id="close-shortcuts-btn" class="text-btn" type="button">✕ Close</button>
+      </div>
+      <div class="shortcuts-body">
+        <div class="shortcuts-grid">
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Run Python script or prompt</div>
+            <div class="shortcut-keys"><kbd>Ctrl</kbd> + <kbd>Enter</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Format code style &amp; PEP 8</div>
+            <div class="shortcut-keys"><kbd>Ctrl</kbd> + <kbd>S</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Launch Step Debugger / Trace</div>
+            <div class="shortcut-keys"><kbd>Ctrl</kbd> + <kbd>D</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Suggest Code Improvements</div>
+            <div class="shortcut-keys"><kbd>Ctrl</kbd> + <kbd>I</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Performance &amp; Time Complexity Profile</div>
+            <div class="shortcut-keys"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Toggle Keyboard Shortcuts Modal</div>
+            <div class="shortcut-keys"><kbd>Ctrl</kbd> + <kbd>/</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Close Modals / Debugger</div>
+            <div class="shortcut-keys"><kbd>Esc</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Step Forward in Debugger</div>
+            <div class="shortcut-keys"><kbd>→</kbd> or <kbd>N</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Step Back in Debugger</div>
+            <div class="shortcut-keys"><kbd>←</kbd> or <kbd>P</kbd></div>
+          </div>
+          <div class="shortcut-item">
+            <div class="shortcut-desc">Auto Step / Pause Debugger</div>
+            <div class="shortcut-keys"><kbd>Space</kbd></div>
+          </div>
+        </div>
+      </div>
+      <div class="shortcuts-footer">
+        <span>Tip: Shortcuts work anywhere on the page, including inside the editor textarea. On macOS, <kbd>Cmd</kbd> is supported.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Floating Action Button (FAB) Speed Dial Menu -->
+  <div id="mobile-fab-container" class="mobile-fab-container">
+    <div id="fab-menu" class="fab-menu hidden">
+      <button id="fab-run-btn" class="fab-action-btn fab-action-run" type="button" title="Run Script (Ctrl+Enter)">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+        <span>Run Script</span>
+      </button>
+      <button id="fab-format-btn" class="fab-action-btn" type="button" title="Format Python Code (Ctrl+S)">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m15 4 5 5-5 5"></path><path d="M4 20h7"></path><path d="M4 8h11"></path>
+        </svg>
+        <span>Format Code</span>
+      </button>
+      <button id="fab-debug-btn" class="fab-action-btn" type="button" title="Step Debug Trace (Ctrl+D)">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="8" y="8" width="8" height="8" rx="2"></rect>
+          <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+        </svg>
+        <span>Debug Trace</span>
+      </button>
+      <button id="fab-suggest-btn" class="fab-action-btn" type="button" title="Suggest Improvements (Ctrl+I)">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+        </svg>
+        <span>Suggest</span>
+      </button>
+      <button id="fab-profile-btn" class="fab-action-btn" type="button" title="Performance Profile (Ctrl+Shift+P)">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+        </svg>
+        <span>Performance Profile</span>
+      </button>
+      <button id="fab-tests-btn" class="fab-action-btn" type="button" title="Generate Unit Tests">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <path d="m9 15 2 2 4-4"></path>
+        </svg>
+        <span>Unit Tests</span>
+      </button>
+    </div>
+    <button id="fab-main-btn" class="fab-main-btn" type="button" aria-label="Code Operations Menu" title="Code Operations Menu">
+      <svg id="fab-icon-main" class="fab-main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+      <svg id="fab-icon-close" class="fab-main-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Floating Toast Notification -->
+  <div id="toast-notification" class="toast-notification hidden">
+    <svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+    </svg>
+    <span id="toast-message">Shareable code link copied to clipboard!</span>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.sh/@google/genai@^0.8.0",
+        "marked": "https://esm.sh/marked@^15.0.8"
+      }
+    }
+  </script>
+
+  <script type="module" src="/index.ts"></script>
+</body>
+</html>

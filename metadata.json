@@ -1,0 +1,8 @@
+{
+  "name": "AQENIX",
+  "description": "Python Code Sandbox built by Kishor SV",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
