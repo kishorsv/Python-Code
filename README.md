@@ -872,3 +872,5 @@ Your feedback, ideas, and contributions can help shape the future of the project
 ## 🧠 AQENIX
 
 > **Code smarter. Understand deeper. Build faster.**
+> Kishor sv
+> 
