@@ -868,7 +868,6 @@ If you find AQENIX useful or interesting, consider giving the repository a ⭐ o
 Your feedback, ideas, and contributions can help shape the future of the project.
 
 ---
-kishor sv
 
 
 ## 🧠 AQENIX
